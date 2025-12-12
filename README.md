@@ -2,9 +2,9 @@
 
 ---
 
-## This project contains 12 JavaScript exercises for callback functions and asynchronous JavaScript. Some tasks are implemented as a function and executed with example values. They can be run separately. Some Tasks use prompt-sync to collect user input and run directly in the terminal.
+### This project contains 12 JavaScript exercises for callback functions and asynchronous JavaScript. Some tasks are implemented as a function and executed with example values. They can be run separately. Some Tasks use prompt-sync to collect user input and run directly in the terminal.
 
-## ეს პროექტი შეიცავს 12 JavaScript ამოცანას, რომლებიც მოიცავს callback ფუნქციებსა და ასინქრონულ ჯავასკრიპტს. ზოგიერთი ამოცანა დაწერილია ცალკე ფუნქციად. ისინი გამოყოფილად გამოიძახება. ამოცანები ტერმინალში მუშაობს და მომხმარებლის ინფუთს იღებს prompt-sync–ით.
+### ეს პროექტი შეიცავს 12 JavaScript ამოცანას, რომლებიც მოიცავს callback ფუნქციებსა და ასინქრონულ ჯავასკრიპტს. ზოგიერთი ამოცანა დაწერილია ცალკე ფუნქციად. ისინი გამოყოფილად გამოიძახება. ამოცანები ტერმინალში მუშაობს და მომხმარებლის ინფუთს იღებს prompt-sync–ით.
 
 ---
 
@@ -34,7 +34,7 @@
 
 - Promise with 50% chance for Resolve/Reject
 
-### Promise Chain (3 steps)/7️⃣ Promise Chain (3 ნაბიჯით)
+### Promise Chain (3 steps)/ Promise Chain (3 ნაბიჯით)
 
 - Promise Chaining example with 3 steps and individual messages
 
